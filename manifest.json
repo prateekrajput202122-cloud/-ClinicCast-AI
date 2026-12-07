@@ -1,0 +1,24 @@
+{
+  "files": [
+    "requirements.txt",
+    "README.md",
+    "cliniccast/__init__.py",
+    "cliniccast/core_math.py",
+    "cliniccast/data_generator.py",
+    "cliniccast/diagnosis.py",
+    "cliniccast/preprocessing.py",
+    "cliniccast/aggregation.py",
+    "cliniccast/analysis.py",
+    "cliniccast/models.py",
+    "cliniccast/backtesting.py",
+    "cliniccast/forecasting.py",
+    "cliniccast/reconciliation.py",
+    "cliniccast/scenarios.py",
+    "cliniccast/planning.py",
+    "cliniccast/reporting.py",
+    "cliniccast/pipeline.py",
+    "streamlit_app.py",
+    "tests/test_core.py",
+    "notebooks/ClinicCast_Pipeline.ipynb"
+  ]
+}
